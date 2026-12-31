@@ -1,0 +1,528 @@
+{
+  "mpd": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/model.mpd",
+  "io": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/model.io",
+  "bom_xml": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/bom.xml",
+  "bom_csv": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/bom.csv",
+  "brickcad_check": {
+    "parts": 531,
+    "joints": 2333,
+    "collisions": [],
+    "n_collisions": 0,
+    "hints": [],
+    "misaligned": [],
+    "tight": [],
+    "approximate_joints": [],
+    "pieces": 1,
+    "loose": [],
+    "isolated": [],
+    "ok": true
+  },
+  "brickcad_sturdiness": {
+    "grade": "sturdy",
+    "summary": "every seam holds 3 times its weight or more, takes a 2 N poke at its top and a 15 degree tilt; nothing slides out or off",
+    "parts": 531,
+    "mass_kg": 0.561,
+    "seams_weighed": 10,
+    "studs": 2317,
+    "least_safety": null,
+    "least_push_n": 6.82,
+    "least_tilt_deg": 73.99,
+    "places": {
+      "falls_apart": 0,
+      "weak": 0,
+      "a_poke_opens": 0,
+      "a_tilt_opens": 0
+    },
+    "falls_apart": [],
+    "weakest": [],
+    "easiest_to_push": [],
+    "first_to_tilt": [],
+    "pieces": {
+      "count": 1,
+      "on_the_table": 1,
+      "largest": [
+        {
+          "parts": 531,
+          "mass_g": 561.4,
+          "on_the_table": true,
+          "stands_on": "the table",
+          "unit": null,
+          "at": [
+            340.0,
+            -56.0,
+            160.0
+          ],
+          "stands": true,
+          "push_n": 6.82,
+          "tilt_deg": 74.0
+        }
+      ]
+    },
+    "how": "each structure weighed on the studs that hold it, course by course; a stud holds 2.68 N (StableLego's stairs of 2x4 bricks: 19 steps hold, 20 do not); pins, axles, clips and hinges taken as holding - what slides along them, or rests joined to nothing on another, is `slides`; push_n at the top of what stands on the seam (1 N = the weight of 100 g)",
+    "slides": {
+      "summary": "nothing slides: no shaft is free in its holes, and no piece rests loose on another (sturdiness() looks at what slides with friction 0.4, plastic on plastic)",
+      "how": "a shaft is held along its line by friction alone (0.4, plastic on plastic): its weight slides it out once its way out points down more than 21.8 degrees (`tilt_deg`: how far the model is tilted first; nothing stopping it within a stud). A piece joined to nothing on another, shifted each way: flat on it, it slides at a tilt of 21.8 degrees or a push at its foot of 0.4 times its weight; on wheels that turn it rolls, held by the friction in its axles alone. What is marked loose_on_purpose is said, and not graded"
+    },
+    "seconds": {
+      "check": 0.0,
+      "weighing": 0.2,
+      "slides": 0.0
+    }
+  },
+  "brickcad_assembly": {
+    "says": "it can be built in the order as given",
+    "units": 531,
+    "order_looked_at": "by step (the parts of one step in some order, or put together and pushed in as one piece)",
+    "in_that_order": true,
+    "can_be_put_together": true,
+    "a_step_ahead_of_what_holds_them": 1,
+    "seconds": 1.4
+  },
+  "brickcad_describe": {
+    "model": "barcelona_pavilion.ldr",
+    "parts": 532,
+    "size_ldu": [
+      680.0,
+      112.0,
+      320.0
+    ],
+    "size_studs": [
+      34.0,
+      16.0
+    ],
+    "height_bricks": 4.7,
+    "kinds": {
+      "Tile": 343,
+      "Plate": 128,
+      "Brick": 49,
+      "Bar": 8,
+      "Slope": 2,
+      "Minifig Statuette": 1,
+      "Sticker": 1
+    },
+    "submodels": {},
+    "steps": 6,
+    "rev": 142
+  },
+  "brickcad_theme": {
+    "model": "barcelona_pavilion.ldr",
+    "parts": 532,
+    "size_ldu": [
+      680.0,
+      112.0,
+      320.0
+    ],
+    "size_studs": [
+      34.0,
+      16.0
+    ],
+    "height_bricks": 4.7,
+    "kinds": {
+      "Tile": 343,
+      "Plate": 128,
+      "Brick": 49,
+      "Bar": 8,
+      "Slope": 2,
+      "Sticker": 1,
+      "Minifig Statuette": 1
+    },
+    "submodels": {},
+    "steps": 6,
+    "rev": 0,
+    "style": {
+      "like": "architecture",
+      "against": "the 27 Architecture sets of 400 parts and more",
+      "parts": 531,
+      "within": 10,
+      "of": 14,
+      "outside_what_any_of_them_does": [
+        {
+          "measure": "sideways",
+          "what_it_is": "share of parts lying on their side (studs not up)",
+          "here": 0.0,
+          "theirs": [
+            0.001,
+            0.722
+          ],
+          "where": "below all of them",
+          "what_sets_do": "almost everything is stacked studs up. Sets build sideways too: brackets (99780, 99207, 36840, 2436b) and bricks with studs on the side (87087, 4070, 11211, 22885) carry facing tiles, signs, lamps, sills, shutters and lettering - cladding(cells, face, levels) lays such bands (sills, string courses, a frieze of round plates) or a smooth panel round the windows on a wall in one call"
+        },
+        {
+          "measure": "small_share",
+          "what_it_is": "share of 1 x 1 and 1 x 2 parts among those with a size in their name",
+          "here": 0.77,
+          "theirs": [
+            0.403,
+            0.724
+          ],
+          "where": "above all of them"
+        },
+        {
+          "measure": "kind_tile",
+          "what_it_is": "share of tiles",
+          "here": 0.646,
+          "theirs": [
+            0.083,
+            0.615
+          ],
+          "where": "above all of them",
+          "what_sets_do": "tiled over: the sets tile the pavement, floors, sills, steps and tops, and leave studs on lawns, yards, back lots and flat roofs - a plate in a green or tan for a lawn or a bed a plate up, the base's own studs elsewhere. unpave(cells) takes the tiles off an area"
+        },
+        {
+          "measure": "kind_bracket_snot",
+          "what_it_is": "share of parts that turn the studs (brackets, studs on the side, clips, hinges, jumpers)",
+          "here": 0,
+          "theirs": [
+            0.008,
+            0.206
+          ],
+          "where": "below all of them",
+          "what_sets_do": "few parts that turn the studs or hold something: brackets, bricks with studs on the side, clips with bars, hinges, jumpers (cladding() puts bricks with studs on the side in a wall's courses and lays tiles on them)"
+        }
+      ],
+      "toward_an_end_of_their_range": [
+        {
+          "measure": "shapes_per_100",
+          "here": 6.2,
+          "their_middle_half": [
+            6.6,
+            12.4
+          ],
+          "where": "low"
+        },
+        {
+          "measure": "parts_per_stud2",
+          "here": 0.98,
+          "their_middle_half": [
+            1.2,
+            2.12
+          ],
+          "where": "low"
+        },
+        {
+          "measure": "kind_plate",
+          "here": 0.211,
+          "their_middle_half": [
+            0.221,
+            0.318
+          ],
+          "where": "low"
+        },
+        {
+          "measure": "kind_slope",
+          "here": 0.004,
+          "their_middle_half": [
+            0.018,
+            0.083
+          ],
+          "where": "low"
+        }
+      ],
+      "every_measure": {
+        "lots_per_100": {
+          "here": 13.7,
+          "their_middle_half": [
+            9.4,
+            18.1
+          ],
+          "where": "in the middle"
+        },
+        "shapes_per_100": {
+          "here": 6.2,
+          "their_middle_half": [
+            6.6,
+            12.4
+          ],
+          "where": "low"
+        },
+        "colours_2pct": {
+          "here": 8,
+          "their_middle_half": [
+            6,
+            9
+          ],
+          "where": "in the middle"
+        },
+        "top_colour_share": {
+          "here": 0.39,
+          "colour": "Tan",
+          "their_middle_half": [
+            0.297,
+            0.466
+          ],
+          "where": "in the middle"
+        },
+        "sideways": {
+          "here": 0.0,
+          "their_middle_half": [
+            0.036,
+            0.328
+          ],
+          "where": "below all of them"
+        },
+        "small_share": {
+          "here": 0.77,
+          "their_middle_half": [
+            0.55,
+            0.688
+          ],
+          "where": "above all of them"
+        },
+        "parts_per_stud2": {
+          "here": 0.98,
+          "their_middle_half": [
+            1.2,
+            2.12
+          ],
+          "where": "low"
+        },
+        "kind_tile": {
+          "here": 0.646,
+          "their_middle_half": [
+            0.193,
+            0.316
+          ],
+          "where": "above all of them"
+        },
+        "kind_plate": {
+          "here": 0.211,
+          "their_middle_half": [
+            0.221,
+            0.318
+          ],
+          "where": "low"
+        },
+        "kind_brick": {
+          "here": 0.092,
+          "their_middle_half": [
+            0.025,
+            0.109
+          ],
+          "where": "in the middle"
+        },
+        "kind_slope": {
+          "here": 0.004,
+          "their_middle_half": [
+            0.018,
+            0.083
+          ],
+          "where": "low"
+        },
+        "kind_curved": {
+          "here": 0.03,
+          "their_middle_half": [
+            0.028,
+            0.144
+          ],
+          "where": "in the middle"
+        },
+        "kind_bracket_snot": {
+          "here": 0,
+          "their_middle_half": [
+            0.034,
+            0.102
+          ],
+          "where": "below all of them"
+        },
+        "kind_window_door": {
+          "here": 0.015,
+          "their_middle_half": [
+            0.01,
+            0.032
+          ],
+          "where": "in the middle"
+        }
+      },
+      "note": "numbers of parts, not looks: they say where the model differs from what the designers of those sets do - look at the renders for whether it matters here",
+      "their_parts_little_used_here": [
+        {
+          "part": "3023b",
+          "title": "",
+          "in_their_sets": "27 of 27",
+          "their_per_1000": 85.47,
+          "on_its_side_in_theirs": 0.14,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "2412b",
+          "title": "Tile  1 x  2 Grille with Groove",
+          "in_their_sets": "15 of 27",
+          "their_per_1000": 46.21,
+          "on_its_side_in_theirs": 1.0,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "6141",
+          "title": "Plate  1 x  1 Round",
+          "in_their_sets": "23 of 27",
+          "their_per_1000": 26.8,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "15573",
+          "title": "Plate  1 x  2 with Groove with 1 Centre Stud, without Understud",
+          "in_their_sets": "19 of 27",
+          "their_per_1000": 24.83,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "3623",
+          "title": "Plate  1 x  3",
+          "in_their_sets": "23 of 27",
+          "their_per_1000": 18.02,
+          "here_per_1000": 3.8
+        },
+        {
+          "part": "3020",
+          "title": "Plate  2 x  4",
+          "in_their_sets": "25 of 27",
+          "their_per_1000": 10.77,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "3068b",
+          "title": "Tile  2 x  2 with Groove",
+          "in_their_sets": "19 of 27",
+          "their_per_1000": 13.01,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "87079",
+          "title": "Tile  2 x  4",
+          "in_their_sets": "16 of 27",
+          "their_per_1000": 15.18,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "3022",
+          "title": "Plate  2 x  2",
+          "in_their_sets": "22 of 27",
+          "their_per_1000": 10.87,
+          "here_per_1000": 1.9
+        },
+        {
+          "part": "2420",
+          "title": "Plate  2 x  2 Corner",
+          "in_their_sets": "22 of 27",
+          "their_per_1000": 9.87,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "63864",
+          "title": "Tile  1 x  3",
+          "in_their_sets": "21 of 27",
+          "their_per_1000": 9.25,
+          "here_per_1000": 0.0
+        },
+        {
+          "part": "87087",
+          "title": "Brick  1 x  1 with Stud on 1 Side",
+          "in_their_sets": "18 of 27",
+          "their_per_1000": 9.17,
+          "here_per_1000": 0.0
+        }
+      ]
+    }
+  },
+  "studio_convert": {
+    "path": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/model.io",
+    "total_parts": 532
+  },
+  "studio_colors": {
+    "total_parts": 532,
+    "unavailable_parts": 1,
+    "unavailable": [
+      {
+        "part": "3026.dat",
+        "description": "Plate 6 x 24",
+        "color": 0,
+        "color_name": "Black",
+        "quantity": 1,
+        "bricklink": "3026",
+        "closest_colors": [
+          {
+            "color": 72,
+            "name": "Dark Bluish Gray"
+          },
+          {
+            "color": 7,
+            "name": "Light Gray"
+          },
+          {
+            "color": 71,
+            "name": "Light Bluish Gray"
+          },
+          {
+            "color": 15,
+            "name": "White"
+          }
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "part": "box5-12.dat",
+        "description": "",
+        "color": 0,
+        "color_name": "Black",
+        "quantity": 1,
+        "reason": "not in Studio's part catalogue"
+      }
+    ]
+  },
+  "studio_bom_xml": {
+    "path": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/bom.xml",
+    "format": "bricklink",
+    "lots": 73,
+    "total_parts": 531,
+    "not_exported_parts": 1,
+    "not_exported": [
+      {
+        "part": "box5-12.dat",
+        "description": "",
+        "color_name": "Black",
+        "quantity": 1,
+        "reason": "not in Studio's part catalogue"
+      }
+    ]
+  },
+  "studio_bom_csv": {
+    "path": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/bom.csv",
+    "format": "rebrickable",
+    "lots": 73,
+    "total_parts": 531,
+    "not_exported_parts": 1,
+    "not_exported": [
+      {
+        "part": "box5-12.dat",
+        "description": "",
+        "color_name": "Black",
+        "quantity": 1,
+        "reason": "not in Studio's part catalogue"
+      }
+    ]
+  },
+  "renders": [
+    "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/renders/front_3q.png",
+    "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/renders/back_3q.png",
+    "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/renders/front.png",
+    "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/renders/top.png",
+    "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/renders/contact_sheet.png"
+  ],
+  "instructions": {
+    "steps": 20,
+    "html": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/instructions/index.html",
+    "stickers": {
+      "n": 1,
+      "copies": 1,
+      "sheet": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/instructions/stickers.pdf",
+      "what": "a page after the steps shows them numbered as the steps do; the sheet prints them at their true size"
+    },
+    "steps_json": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/instructions/steps.json",
+    "camera_moved_to_show_the_new_parts": [
+      12,
+      14
+    ],
+    "pdf": "/Users/kanxuanhe/Document/261212_lego-mock/lego-mock/projects/barcelona-pavilion/instructions/instructions.pdf"
+  }
+}

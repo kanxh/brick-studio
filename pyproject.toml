@@ -1,0 +1,19 @@
+[project]
+name = "lego-mock"
+version = "0.1.0"
+description = "AI-assisted LEGO MOC design workflow (brickcad + BrickLink Studio MCP)"
+requires-python = ">=3.12"
+dependencies = [
+    "brickcad",
+    "mcp>=1.9,<3",
+    "numpy>=2",
+    "pillow>=10",
+    "pydantic>=2",
+    "scipy>=1.14",
+    "coal>=3",
+    "moderngl>=5.12",
+    "tomlkit>=0.13",
+]
+
+[tool.uv.sources]
+brickcad = { path = "tools/brickcad", editable = true }

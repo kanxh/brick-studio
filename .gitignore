@@ -1,0 +1,38 @@
+# Python / virtual environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# OS & editor temporary files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.log
+.idea/
+.vscode/
+.env
+
+# Tool caches, data & backups (brickcad / BrickLink Studio)
+tools/brickcad/data/
+brickcad_out/
+.brickcad-cache/
+*.bak*
+*.history/
+*.prev
+
+# Ignore all projects except barcelona-pavilion (demo), and exclude generated instructions
+projects/*
+!projects/barcelona-pavilion/
+projects/*/instructions/

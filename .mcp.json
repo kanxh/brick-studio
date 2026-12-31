@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "brickcad": {
+      "command": "/Users/kanxuanhe/Document/261231_lego-mock/lego-mock/.venv/bin/brickcad",
+      "args": ["mcp"],
+      "env": {
+        "BRICKCAD_LDRAW": "/Applications/Studio 2.0/ldraw",
+        "BRICKCAD_OUT": "/Users/kanxuanhe/Document/261231_lego-mock/lego-mock/projects"
+      }
+    },
+    "bricklink-studio": {
+      "command": "/Users/kanxuanhe/Document/261231_lego-mock/lego-mock/.venv/bin/python",
+      "args": [
+        "/Users/kanxuanhe/Document/261231_lego-mock/lego-mock/tools/BrickLink-Studio-MCP/server.py"
+      ],
+      "env": {
+        "STUDIO_DIR": "/Applications/Studio 2.0"
+      }
+    }
+  }
+}

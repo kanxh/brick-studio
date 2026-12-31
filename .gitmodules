@@ -1,0 +1,6 @@
+[submodule "tools/brickcad"]
+	path = tools/brickcad
+	url = https://github.com/yuezhouhu/brickcad.git
+[submodule "tools/BrickLink-Studio-MCP"]
+	path = tools/BrickLink-Studio-MCP
+	url = https://github.com/kacper673/BrickLink-Studio-MCP.git

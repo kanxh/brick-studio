@@ -1,0 +1,75 @@
+part,colour,ldraw_colour,count,title
+3069b,White,15,105,Tile  1 x  2 with Groove
+3069b,Tan,19,93,Tile  1 x  2 with Groove
+3070b,Tan,19,38,Tile  1 x  1 with Groove
+3069b,Trans_Light_Blue,43,30,Tile  1 x  2 with Groove
+3070b,White,15,16,Tile  1 x  1 with Groove
+85861,Light_Bluish_Gray,71,16,Plate  1 x  1 Round with Open Stud
+3004,Trans_Clear,47,14,Brick  1 x  2
+3024,Tan,19,11,Plate  1 x  1
+3069b,Dark_Tan,28,11,Tile  1 x  2 with Groove
+3666,Tan,19,11,Plate  1 x  6
+3021,White,15,9,Plate  2 x  3
+3069b,Trans_Clear,47,9,Tile  1 x  2 with Groove
+4162,Black,0,9,Tile  1 x  8
+3024,Black,0,8,Plate  1 x  1
+3460,Tan,19,8,Plate  1 x  8
+87994,Light_Bluish_Gray,71,8,Bar  3L
+3070b,Black,0,7,Tile  1 x  1 with Groove
+3710,Black,0,7,Plate  1 x  4
+3005,Tan,19,6,Brick  1 x  1
+3034,Tan,19,6,Plate  2 x  8
+3070b,Trans_Clear,47,6,Tile  1 x  1 with Groove
+3009,Tan,19,5,Brick  1 x  6
+3710,Tan,19,5,Plate  1 x  4
+3005,Trans_Clear,47,4,Brick  1 x  1
+3005,Dark_Green,288,4,Brick  1 x  1
+3070b,Dark_Tan,28,4,Tile  1 x  1 with Groove
+3070b,Trans_Light_Blue,43,4,Tile  1 x  1 with Groove
+4477,Tan,19,4,Plate  1 x 10
+3008,Tan,19,3,Brick  1 x  8
+3024,Dark_Bluish_Gray,72,3,Plate  1 x  1
+3958,White,15,3,Plate  6 x  6
+2431,Black,0,2,Tile  1 x  4 with Groove
+2431,Tan,19,2,Tile  1 x  4 with Groove
+3008,Dark_Green,288,2,Brick  1 x  8
+3009,Dark_Green,288,2,Brick  1 x  6
+3010,Tan,19,2,Brick  1 x  4
+3010,Dark_Green,288,2,Brick  1 x  4
+3021,Black,0,2,Plate  2 x  3
+3024,Dark_Green,288,2,Plate  1 x  1
+3024,Sand_Green,378,2,Plate  1 x  1
+3027,Tan,19,2,Plate  6 x 16
+3033,Tan,19,2,Plate  6 x 10
+3035,White,15,2,Plate  4 x  8
+3035,Dark_Blue,272,2,Plate  4 x  8
+3036,Tan,19,2,Plate  6 x  8
+3069b,Black,0,2,Tile  1 x  2 with Groove
+3623,Black,0,2,Plate  1 x  3
+4162,Tan,19,2,Tile  1 x  8
+4282,Tan,19,2,Plate  2 x 16
+54200,White,15,2,Slope Brick 31  1 x  1 x  0.667
+6636,Black,0,2,Tile  1 x  6
+91405,Black,0,2,Plate 16 x 16 with Underside Ribs
+92438,Black,0,2,Plate  8 x 16
+3004,Tan,19,1,Brick  1 x  2
+3005,Reddish_Brown,70,1,Brick  1 x  1
+3005,Dark_Orange,484,1,Brick  1 x  1
+3010,Reddish_Brown,70,1,Brick  1 x  4
+3010,Dark_Orange,484,1,Brick  1 x  4
+3022,Black,0,1,Plate  2 x  2
+3023,Tan,19,1,Plate  1 x  2
+3024,Dark_Orange,484,1,Plate  1 x  1
+3026,Black,0,1,Plate  6 x 24
+3036,Black,0,1,Plate  6 x  8
+3460,Dark_Green,288,1,Plate  1 x  8
+3460,Sand_Green,378,1,Plate  1 x  8
+3666,Dark_Green,288,1,Plate  1 x  6
+3666,Sand_Green,378,1,Plate  1 x  6
+3710,Dark_Green,288,1,Plate  1 x  4
+3710,Sand_Green,378,1,Plate  1 x  4
+3710,Dark_Orange,484,1,Plate  1 x  4
+4282,Black,0,1,Plate  2 x 16
+6636,Tan,19,1,Tile  1 x  6
+90398,Pearl_Gold,297,1,Minifig Statuette
+sticker-barcelona-pavilion-1d81fd84,Black,0,1,"Sticker  7.8 x  0.8 with ""Barcelona Pavilion"""
